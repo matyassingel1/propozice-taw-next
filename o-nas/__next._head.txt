@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[16683,["/propozice-taw-next/_next/static/chunks/0fzt~ys5zfx4l.js"],"ViewportBoundary"]
+3:I[16683,["/propozice-taw-next/_next/static/chunks/0fzt~ys5zfx4l.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"TAW s.r.o. — INSIZE měřidla, SPIDER sečení, LED osvětlení, FVE elektřina · Ostrava"}],["$","meta","1",{"name":"description","content":"TAW (IČO 60318538) — Ostrava-Mariánské Hory, areál bývalého dolu Jan Šverma. Pět činností: měřidla INSIZE, sečení svahovou sekačkou SPIDER ILD01, LED osvětlení, knihy & CD, výroba a distribuce elektřiny z FVE. Součást Weppler Group."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"RsO2av3ryolp_8e-1Nrpo"}
